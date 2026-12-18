@@ -1,12 +1,9 @@
-pip install numpy==1.19.2
-pip install pandas==0.25.3
-pip install matplotlib==3.1.1
-pip install scikit-learn==0.22.2.post1
-pip install lightgbm==4.0.0
-pip install xgboost==1.6.2
-pip install catboost==1.2
-pip install seaborn==0.10.1
-
-
-
- 
+streamlit
+numpy==1.26.4
+pandas==2.2.3
+matplotlib==3.9.2
+scikit-learn==1.5.2
+xgboost==2.1.2
+lightgbm==4.5.0
+catboost==1.2.8
+pyarrow==18.1.0
